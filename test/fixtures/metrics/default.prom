@@ -1,0 +1,28 @@
+# HELP issue_count Anzahl der Jira-Issues je Projekt, Priorität und Status.
+# TYPE issue_count gauge
+
+issue_count{project="A",priority="trivial",status="open"} 1
+issue_count{project="A",priority="trivial",status="in_progress"} 2
+issue_count{project="A",priority="trivial",status="in_review"} 3
+issue_count{project="A",priority="trivial",status="done"} 4
+
+issue_count{project="A",priority="minor",status="open"} 2
+issue_count{project="A",priority="minor",status="in_progress"} 3
+issue_count{project="A",priority="minor",status="in_review"} 4
+issue_count{project="A",priority="minor",status="done"} 5
+
+issue_count{project="A",priority="major",status="open"} 3
+issue_count{project="A",priority="major",status="in_progress"} 4
+issue_count{project="A",priority="major",status="in_review"} 5
+issue_count{project="A",priority="major",status="done"} 6
+
+issue_count{project="A",priority="critical",status="open"} 4
+issue_count{project="A",priority="critical",status="in_progress"} 5
+issue_count{project="A",priority="critical",status="in_review"} 6
+issue_count{project="A",priority="critical",status="done"} 7
+
+issue_count{project="A",priority="blocker",status="open"} 5
+issue_count{project="A",priority="blocker",status="in_progress"} 6
+issue_count{project="A",priority="blocker",status="in_review"} 7
+issue_count{project="A",priority="blocker",status="done"} 8
+

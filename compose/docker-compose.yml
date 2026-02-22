@@ -1,0 +1,17 @@
+services:
+  jira-exporter:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    ports:
+      - "9469:9469"
+    environment:
+      JIRA_BASE_URL: "https://jira.example.com"
+      JIRA_TOKEN: "${JIRA_TOKEN}"
+      EXPORTER_CONFIG: "/config/exporter.yaml"
+      PORT: "9469"
+      LOG_LEVEL: "info"
+    volumes:
+      - ./config/exporter.example.yaml:/config/exporter.yaml:ro
+    restart: unless-stopped
+

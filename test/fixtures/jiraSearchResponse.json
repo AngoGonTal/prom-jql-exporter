@@ -1,0 +1,196 @@
+{
+    "expand": "schema,names",
+    "startAt": 0,
+    "maxResults": 50,
+    "total": 3,
+    "issues": [
+        {
+            "expand": "operations,versionedRepresentations,editmeta,changelog,renderedFields",
+            "id": "167189842",
+            "self": "https://jira.example.com/rest/api/2/issue/167189842",
+            "key": "PROJ-2727",
+            "fields": {
+                "project": {
+                    "self": "https://jira.example.com/rest/api/2/project/12345",
+                    "id": "12345",
+                    "key": "PROJ",
+                    "name": "PROJ-Plattform",
+                    "projectTypeKey": "software",
+                    "avatarUrls": {
+                        "48x48": "https://jira.example.com/secure/projectavatar?pid=12345&avatarId=38601",
+                        "24x24": "https://jira.example.com/secure/projectavatar?size=small&pid=12345&avatarId=38601",
+                        "16x16": "https://jira.example.com/secure/projectavatar?size=xsmall&pid=12345&avatarId=38601",
+                        "32x32": "https://jira.example.com/secure/projectavatar?size=medium&pid=12345&avatarId=38601"
+                    },
+                    "projectCategory": {
+                        "self": "https://jira.example.com/rest/api/2/projectCategory/4711",
+                        "id": "4711",
+                        "description": "Self Contained Systems",
+                        "name": "SCS"
+                    }
+                },
+                "priority": {
+                    "self": "https://jira.example.com/rest/api/2/priority/3",
+                    "iconUrl": "https://jira.example.com/images/icons/priorities/major.svg",
+                    "name": "Major",
+                    "id": "3"
+                },
+                "status": {
+                    "self": "https://jira.example.com/rest/api/2/status/42",
+                    "description": "",
+                    "iconUrl": "https://jira.example.com/",
+                    "name": "Backlog",
+                    "id": "42",
+                    "statusCategory": {
+                        "self": "https://jira.example.com/rest/api/2/statuscategory/2",
+                        "id": 2,
+                        "key": "new",
+                        "colorName": "default",
+                        "name": "To Do"
+                    }
+                }
+            }
+        },
+        {
+            "expand": "operations,versionedRepresentations,editmeta,changelog,renderedFields",
+            "id": "718477516",
+            "self": "https://jira.example.com/rest/api/2/issue/718477516",
+            "key": "PROJ-2725",
+            "fields": {
+                "project": {
+                    "self": "https://jira.example.com/rest/api/2/project/12345",
+                    "id": "12345",
+                    "key": "PROJ",
+                    "name": "PROJ-Plattform",
+                    "projectTypeKey": "software",
+                    "avatarUrls": {
+                        "48x48": "https://jira.example.com/secure/projectavatar?pid=12345&avatarId=38601",
+                        "24x24": "https://jira.example.com/secure/projectavatar?size=small&pid=12345&avatarId=38601",
+                        "16x16": "https://jira.example.com/secure/projectavatar?size=xsmall&pid=12345&avatarId=38601",
+                        "32x32": "https://jira.example.com/secure/projectavatar?size=medium&pid=12345&avatarId=38601"
+                    },
+                    "projectCategory": {
+                        "self": "https://jira.example.com/rest/api/2/projectCategory/4711",
+                        "id": "4711",
+                        "description": "Self Contained Systems",
+                        "name": "SCS"
+                    }
+                },
+                "priority": {
+                    "self": "https://jira.example.com/rest/api/2/priority/2",
+                    "iconUrl": "https://jira.example.com/images/icons/priorities/critical.svg",
+                    "name": "Critical",
+                    "id": "2"
+                },
+                "status": {
+                    "self": "https://jira.example.com/rest/api/2/status/42",
+                    "description": "",
+                    "iconUrl": "https://jira.example.com/",
+                    "name": "Backlog",
+                    "id": "42",
+                    "statusCategory": {
+                        "self": "https://jira.example.com/rest/api/2/statuscategory/2",
+                        "id": 2,
+                        "key": "new",
+                        "colorName": "default",
+                        "name": "To Do"
+                    }
+                }
+            }
+        },
+        {
+            "expand": "operations,versionedRepresentations,editmeta,changelog,renderedFields",
+            "id": "122016167",
+            "self": "https://jira.example.com/rest/api/2/issue/122016167",
+            "key": "PROJ-2722",
+            "fields": {
+                "project": {
+                    "self": "https://jira.example.com/rest/api/2/project/12345",
+                    "id": "12345",
+                    "key": "PROJ",
+                    "name": "PROJ-Plattform",
+                    "projectTypeKey": "software",
+                    "avatarUrls": {
+                        "48x48": "https://jira.example.com/secure/projectavatar?pid=12345&avatarId=38601",
+                        "24x24": "https://jira.example.com/secure/projectavatar?size=small&pid=12345&avatarId=38601",
+                        "16x16": "https://jira.example.com/secure/projectavatar?size=xsmall&pid=12345&avatarId=38601",
+                        "32x32": "https://jira.example.com/secure/projectavatar?size=medium&pid=12345&avatarId=38601"
+                    },
+                    "projectCategory": {
+                        "self": "https://jira.example.com/rest/api/2/projectCategory/4711",
+                        "id": "4711",
+                        "description": "Self Contained Systems",
+                        "name": "SCS"
+                    }
+                },
+                "priority": {
+                    "self": "https://jira.example.com/rest/api/2/priority/1",
+                    "iconUrl": "https://jira.example.com/images/icons/priorities/blocker.svg",
+                    "name": "Blocker",
+                    "id": "1"
+                },
+                "status": {
+                    "self": "https://jira.example.com/rest/api/2/status/15806",
+                    "description": "",
+                    "iconUrl": "https://jira.example.com/images/icons/statuses/generic.png",
+                    "name": "Done",
+                    "id": "15806",
+                    "statusCategory": {
+                        "self": "https://jira.example.com/rest/api/2/statuscategory/2",
+                        "id": 2,
+                        "key": "new",
+                        "colorName": "default",
+                        "name": "To Do"
+                    }
+                }
+            }
+        },
+        {
+            "expand": "operations,versionedRepresentations,editmeta,changelog,renderedFields",
+            "id": "122016168",
+            "self": "https://jira.example.com/rest/api/2/issue/122016168",
+            "key": "PROJ-2723",
+            "fields": {
+                "project": {
+                    "self": "https://jira.example.com/rest/api/2/project/12345",
+                    "id": "12345",
+                    "key": "PROJ",
+                    "name": "PROJ-Plattform",
+                    "projectTypeKey": "software",
+                    "avatarUrls": {
+                        "48x48": "https://jira.example.com/secure/projectavatar?pid=12345&avatarId=38601",
+                        "24x24": "https://jira.example.com/secure/projectavatar?size=small&pid=12345&avatarId=38601",
+                        "16x16": "https://jira.example.com/secure/projectavatar?size=xsmall&pid=12345&avatarId=38601",
+                        "32x32": "https://jira.example.com/secure/projectavatar?size=medium&pid=12345&avatarId=38601"
+                    },
+                    "projectCategory": {
+                        "self": "https://jira.example.com/rest/api/2/projectCategory/4711",
+                        "id": "4711",
+                        "description": "Self Contained Systems",
+                        "name": "SCS"
+                    }
+                },
+                "priority": {
+                    "self": "https://jira.example.com/rest/api/2/priority/1",
+                    "iconUrl": "https://jira.example.com/images/icons/priorities/blocker.svg",
+                    "name": "Blocker",
+                    "id": "1"
+                },
+                "status": {
+                    "self": "https://jira.example.com/rest/api/2/status/15806",
+                    "description": "",
+                    "iconUrl": "https://jira.example.com/images/icons/statuses/generic.png",
+                    "name": "Done",
+                    "id": "15806",
+                    "statusCategory": {
+                        "self": "https://jira.example.com/rest/api/2/statuscategory/2",
+                        "id": 2,
+                        "key": "new",
+                        "colorName": "default",
+                        "name": "To Do"
+                    }
+                }
+            }
+        }
+    ]
+}

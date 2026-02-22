@@ -1,0 +1,52 @@
+jira:
+  baseUrl: "https://jira.example.local"
+  auth:
+    type: "bearer"
+    token: "JIRA_PERSONAL_ACCESS_TOKEN"
+  mock:
+    enabled: true
+
+exporter:
+  cacheTtlSeconds: 900               # Cache validity (15 minutes)
+  listenPort: 9108
+  metricsPath: "/metrics"
+
+queries:
+  - name: "jira_issues_total"
+    description: "All open issues, grouped by status, project, and priority"
+    help: "Number of Jira issues based on JQL"
+    querytype: "counter"
+    type: "gauge"
+    rememberFields: true
+    requestMethod: "GET" # "GET" or "POST"
+    fixturePath: "../test/fixtures/jiraSearchResponse.json"
+    jql: >
+      project in (ABC, XYZ)
+      AND statusCategory != Done
+    fields:
+      - "status"
+      - "project"
+      - "priority"
+
+  - name: "jira_time_spent_seconds"
+    description: "returns jira issues to summarize its total timeSpent "
+    help: "returns jira issues to summarize its total timeSpent."
+    querytype: "sum of timespent"
+    type: "gauge"
+    rememberFields: false
+    requestMethod: "GET" # "GET" or "POST"
+    fixturePath: "../test/fixtures/timeSpent.json"
+    jql: >
+      project in (ABC, XYZ)
+      AND updatedDate > -91d
+    fields:
+      - "wertstrom"
+    windows:
+      - 112d
+      - 91d
+      - 21d
+
+logging:
+  level: "info"
+  format: "json"
+

@@ -1,0 +1,18 @@
+{
+  "name": "prom-jql-exporter",
+  "version": "0.0.1",
+  "description": "Runs JQL commands to a Jira DC instance and exposes them in a text-based format to Prometheus.",
+  "keywords": [
+    "Prometheus",
+    "JQL",
+    "Jira"
+  ],
+  "license": "Apache-2.0",
+  "author": "AngoGonTal",
+  "type": "module",
+  "scripts": {
+    "test": "jest",
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  }
+}
